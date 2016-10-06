@@ -1,5 +1,5 @@
 ### Language
-Used language for GitHub and code is English
+Used language for GitHub and Code is English
 
 ### Commit Messages
 * Normal commit: "message #Issue"
