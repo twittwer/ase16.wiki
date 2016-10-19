@@ -42,12 +42,39 @@
 
 * 'newMessage'(`{ room: 'default', msg: Message }`)
 
+***
+> ### Declaration
+
 > 'event_name'(payload_data)
 
-> Message {
-  _id: string;
-  text: string;
-  author: string;
-  sent_at: Date;
-  room: 'default';
-}
+> Message
+```
+  {  
+    _id: string;  
+    text: string;  
+    author: string;  
+    sent_at: Date;  
+    room: 'default';  
+  }
+```
+
+> Vote
+```
+  {  
+    _id: string;  
+    title: string;  
+    creator?: string;  
+    opened_at?: Date;  
+    closed_at?: Date;  
+    options: {  
+      title: string;  
+      description?: string;  
+      yes_votes?: number;  
+      no_votes?: number;  
+      opinions: {  
+        decider: string;  
+        decision: boolean;  
+      }[];  
+    }[];  
+  }
+```
