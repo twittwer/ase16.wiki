@@ -36,11 +36,11 @@
 
 ### Send Events
 
-* 'sendMessage'(`{ room: 'default', msg: string }`)
+* 'sendMessage'(`{ msg: string }`)
 
 ### Receive Events
 
-* 'newMessage'(`{ room: 'default', msg: Message }`)
+* 'newMessage'(`{ msg: Message }`)
 
 ***
 > ### Declaration
