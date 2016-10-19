@@ -36,10 +36,11 @@
 
 ### Send Events
 
-* 'sendMessage'(`{ msg: string }`)
+* 'sendMessage'(`{ msg: Message }`)
 
 ### Receive Events
 
+* 'sendMessageFailed'(`{ msg: string, error: {}, failedMsg: Message }`)
 * 'newMessage'(`{ msg: Message }`)
 
 ***
