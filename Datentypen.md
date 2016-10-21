@@ -27,7 +27,7 @@ Vote {
 - setOpinion(decisions: Opinion[], callback(success: boolean))
 ```
 Opinion {
-  title: string
+  option_title: string
   decision: boolean
 }
 ```
