@@ -47,7 +47,7 @@ VoteData {
 ```
 - updateOptions(data: OptionData) => updateOptionsSucceeded(), updateOptionsFailed()
 ```
-OptionData {
+OptionsData {
   vote_id: string
   options: Option[]
 }
