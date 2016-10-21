@@ -2,19 +2,19 @@
 - sendVote(vote: Vote, callback(success: boolean))
 ```
 Vote {
-  _id: string
-  *title: string
-  creator: string
-  opened_at: Date
-  closed_at: Date
-  *room: string
-  *options [
+  _id?: string
+  title: string
+  creator?: string
+  opened_at?: Date
+  closed_at?: Date
+  room: string
+  options: [
     {
       *title: string
-      creator: string
-      yes_votes: number
-      no_votes: number
-      opinions [
+      creator?: string
+      yes_votes?: number
+      no_votes?: number
+      opinions?: [
         {
           decider: string
           decision: boolean
@@ -27,14 +27,14 @@ Vote {
 - setOpinion(decisions: Opinion[], callback(success: boolean))
 ```
 Opinion {
-  *option_title: string
-  *decision: boolean
+  option_title: string
+  decision: boolean
 }
 ```
 - updateOptions(options: Option[], callback(success: boolean))
 ```
 Option {
-  *title: string
+  title: string
 }
 ```
 ***
@@ -42,21 +42,21 @@ Option {
 - sendVote(data: VoteData) => sendVoteSucceeded(), sendVoteFailed()
 ```
 VoteData {
-  *vote: Vote
+  vote: Vote
 }
 ```
 - updateOptions(data: OptionData) => updateOptionsSucceeded(), updateOptionsFailed()
 ```
 OptionData {
-  *vote_id: string
-  *options: Option[]
+  vote_id: string
+  options: Option[]
 }
 ```
 - sendOpinion(data: OpinionData) => sendOpinionSucceeded(), sendOpinionFailed()
 ```
 OpinionData {
-  *vote_id: string
-  *decisions: Opinion[]
+  vote_id: string
+  decisions: Opinion[]
 }
 ```
 ***
