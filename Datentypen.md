@@ -24,7 +24,7 @@ Vote {
   ]
 }
 ```
-- setOpinion(decisions: Opinion[], callback(success: boolean))
+- sendOpinion(decisions: Opinion[], callback(success: boolean))
 ```
 Opinion {
   option_title: string
