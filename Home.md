@@ -1,6 +1,3 @@
-### WIKI
-[Schnittstellen/Kommunikation](https://github.com/twittwer/ase16/wiki/Schnittstellen-Kommunikation)
-
 ### Language
 Used language for GitHub and Code is English
 
